@@ -1,3 +1,3 @@
 - Relay reconnection when closed connection in trigger node.
 - Update nostr-tools to latest
-- DM(NIP-17)
+- DM([NIP-17](https://github.com/nostr-protocol/nips/blob/master/17.md))
