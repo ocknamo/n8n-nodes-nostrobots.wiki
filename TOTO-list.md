@@ -1,0 +1,2 @@
+- Update nostr-tools to latest
+- DM(NIP-17)
