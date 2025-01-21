@@ -1,3 +1,3 @@
 - Relay reconnection when closed connection in trigger node.
-- Update nostr-tools to latest
+- ~~Update nostr-tools to latest~~ https://github.com/ocknamo/n8n-nodes-nostrobots/releases/tag/1.1.0
 - DM([NIP-17](https://github.com/nostr-protocol/nips/blob/master/17.md))
